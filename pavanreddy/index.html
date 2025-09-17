@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Restaurant — Final Polished</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: #fff;
+      color: #16181b;
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+
+    .site-header {
+      background: #ff7d75;
+    }
+    .header-inner {
+      max-width: 1200px;
+      width: 100%;
+      height: 64px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 32px;
+    }
+    .primary-nav ul {
+      list-style: none;
+      display: flex;
+      gap: 40px;
+    }
+    .primary-nav a {
+      color: #222;
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .menu-icon {
+      width: 48px;
+      height: 48px;
+      cursor: pointer;
+    }
+
+    .hero-wrapper {
+      background: linear-gradient(90deg, #fff5a8 0%, #ffb6c1 100%);
+    }
+    .hero-container {
+      width: 100%;
+      margin: 0 auto;
+      display: flex;
+      align-items: stretch;
+      gap: 48px;
+      min-height: 480px;
+    }
+    .hero-text {
+      flex: 1;
+      max-width: 580px;
+      padding: 64px 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      margin-left: calc((100vw - 1200px) / 2 + 32px);
+    }
+    .hero-text h1 {
+      font-size: 56px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      margin-bottom: 32px;
+    }
+    .hero-text p {
+      font-size: 18px;
+      color: #444;
+      line-height: 1.7;
+      margin-bottom: 12px;
+    }
+    .hero-text button {
+      display: inline-flex;
+      align-items: center;
+      align-self: flex-start;
+      gap: 8px;
+      padding: 12px 16px;
+      font-size: 18px;
+      font-weight: 700;
+      background: #ff7d75;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      margin-top: 16px;
+    }
+    .hero-image {
+      flex: 1;
+      min-width: 40%;
+      object-fit: cover;
+    }
+
+    .section-break {
+      width: 100%;
+      height: 48px;
+      background-color: #fff;
+    }
+
+    .gallery-wrapper {
+      background: linear-gradient(90deg, #fff5a8 0%, #ffb6c1 100%);
+      padding: 64px 0;
+    }
+    .gallery-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 48px;
+      padding: 0 32px;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 220px 220px;
+      grid-template-rows: 220px 220px;
+      gap: 24px;
+    }
+    .gallery-grid > div {
+      background-size: cover;
+      background-position: center;
+    }
+    .gallery-right {
+      grid-row: 1 / 3;
+      grid-column: 2 / 3;
+    }
+    .text-card {
+      flex: 1;
+      max-width: 560px;
+      background: #ff7d75;
+      padding: 48px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      color: #16181b;
+    }
+    .text-card .pre-title {
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+    }
+    .text-card h2 {
+      font-size: 38px;
+      font-weight: 800;
+      text-transform: uppercase;
+      margin-bottom: 32px;
+    }
+    .text-card .click-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 18px;
+      font-weight: 700;
+      color: #16181b;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 0;
+      align-self: flex-start;
+    }
+
+    .site-footer {
+      padding: 24px 0;
+      color: #444;
+      text-align: center;
+      font-size: 14px;
+    }
+    
+    @media(max-width: 1264px) {
+      .hero-text {
+        margin-left: 32px;
+        padding-right: 32px;
+      }
+    }
+    @media(max-width: 1024px) {
+      .hero-container,
+      .gallery-container {
+        flex-direction: column;
+        gap: 0;
+      }
+      .hero-text {
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+      }
+      .hero-text button {
+        align-self: center;
+      }
+      .hero-image {
+        width: 100%;
+        height: 320px;
+        margin-top: 32px;
+      }
+      .text-card {
+        width: 100%;
+        margin-top: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <nav class="primary-nav">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Order</a></li>
+          <li><a href="#">Food</a></li>
+          <li><a href="#">Restaurant</a></li>
+          <li><a href="#">Testimonials</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </nav>
+      <img src="images/menu-bar.png" alt="Menu" class="menu-icon">
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-wrapper">
+      <div class="hero-container">
+        <div class="hero-text">
+          <h1>LOREM IPSUM</h1>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus<br>
+          id est vitae dolor rhoncus tristique. Maecenas metus quam,<br>
+          rhoncus euismod lorem in, sollicitudin viverra eros. Donec<br>
+          dictum luctus quam ut tristique. Curabitur nec faucibus purus.<br>
+          Quisque congue sem nec justo mollis, in tincidunt erat pretium.<br>
+          Sed pulvinar, massa ac porta viverra.</p>
+          <button>Click Me <img src="images/icons8-arrow-30.png" alt="Arrow"></button>
+        </div>
+        <img class="hero-image" src="images/pexels-robin-stickel-70497.jpg" alt="Hero Image">
+      </div>
+    </section>
+
+    <div class="section-break"></div>
+
+    <section class="gallery-wrapper">
+      <div class="gallery-container">
+        <div class="gallery-grid">
+          <div style="background-image:url('images/pexels-rachel-claire-6752433.jpg');"></div>
+          <div class="gallery-right" style="background-image:url('images/pexels-mister-mister-3434523.jpg');"></div>
+          <div style="background-image:url('images/pexels-eva-bronzini-6141651.jpg');"></div>
+        </div>
+        <div class="text-card">
+          <p class="pre-title">LOREM IPSUM</p>
+          <h2>LOREM IPSUM SET ADEMIR</h2>
+          <button class="click-link">Click <img src="images/icons8-arrow-30.png" alt="Arrow"></button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
